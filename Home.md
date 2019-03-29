@@ -40,3 +40,5 @@ I patched the "safe" mapping to -
 This instructs detox to replace special characters with `_'s`
 I used this command then to clean the files up.
 detox -s "iso8859_1" --special -vr "Scans_DigitalFiles/001. Manuscripts"
+
+(safe actually runs as a part of this clean up, this has the added benefit of clearing out any non-iso8859 characters also)
