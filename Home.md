@@ -10,7 +10,9 @@ This application uses a mapping file -
 https://linux.die.net/man/5/detox.tbl
 
 I patched the "safe" mapping to - 
-```diff /usr/share/detox/safe.tbl.bak /usr/share/detox/safe.tbl   108,111c108,111
+
+diff /usr/share/detox/safe.tbl.bak /usr/share/detox/safe.tbl   
+```108,111c108,111
 < 0x23          '#'
 < 0x25          %
 < 0x2b          +
@@ -35,7 +37,8 @@ I patched the "safe" mapping to -
 < 0x29          -       # )
 ---
 > 0x28          (       # (
-> 0x29          )       # )```
+> 0x29          )       # )
+```
 
 This instructs detox to replace special characters with `_'s`
 I used this command then to clean the files up.
